@@ -1,10 +1,10 @@
-Privacy Policy for Simple Video Mockup
+Privacy Policy for NaturalMorph AI
 Last updated: June 2024
-JRWAppDev ("we", "us", or "our") operates the Simple Video Mockup mobile application (the "Service"). This policy informs you of our approach to privacy and data handling.
+JRWAppDev ("we", "us", or "our") operates the NaturalMorph AI mobile application (the "Service"). This policy informs you of our approach to privacy and data handling.
 
 No Data Collection
 
-We do not collect, store, or process any personal data or usage information. The Simple Video Mockup app functions solely to create GIFs and does not require or gather any user data to operate.
+We do not collect, store, or process any personal data or usage information. The NaturalMorph AI app functions solely to create GIFs and does not require or gather any user data to operate.
 
 App Functionality
 
